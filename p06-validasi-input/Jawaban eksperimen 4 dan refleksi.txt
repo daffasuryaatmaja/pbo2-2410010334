@@ -1,0 +1,23 @@
+Eksperimen 4
+1. Huruf tidak masuk ke kolom NPM karena hanya angka yang diperbolehkan. Hal ini diatur oleh Character.isDigit() dan evt.consume().
+
+2. Pesan kesalahan muncul saat fokus berpindah dari kolom email karena event focusLost memeriksa format email.
+
+3. Karena kolom Nama masih kosong dan validasi hanya dijalankan jika kolom sudah diisi. Isian kosong diperiksa saat tombol Daftar diklik.
+
+4. Kolom NPM mendapat fokus karena merupakan isian pertama yang salah.
+
+5. Fokus berpindah ke kolom Nama lengkap. Hal ini diatur oleh properti displayedMnemonic dan labelFor.
+
+6. Ya, data tetap ada karena memilih No membatalkan penghapusan sehingga kosongkan() tidak dijalankan.
+
+Refleksi:
+1. Agar kode lebih rapi, aturan validasi bisa digunakan kembali, dan mudah diuji tanpa menjalankan GUI.
+
+2. Agar pengguna tidak mendapat peringatan terlalu dini. Isian kosong diperiksa saat tombol Daftar diklik.
+
+3. Pencegahan kesalahan: NPM hanya menerima angka, membantu memperbaiki kesalahan: pesan kesalahan muncul di bawah kolom, visibilitas status sistem: jumlah kesalahan ditampilkan dan fokus diarahkan ke isian pertama yang salah.
+
+4. Karena tidak semua pengguna dapat membedakan warna. Pesan teks membantu menjelaskan kesalahan dan cara memperbaikinya.
+
+5. Temuan tentang pesan validasi yang kurang jelas paling bermanfaat karena membantu memperbaiki pesan agar mudah dipahami pengguna.
