@@ -1,0 +1,21 @@
+Eksperimen:
+1. Tabel buku kosong karena tidak menggunakan data contoh. Kelas yang diubah adalah AplikasiBuku.
+
+2. Muncul pesan bahwa kode PBO-001 sudah digunakan. Dialog tambah buku muncul kembali.
+
+3. PanelBuku harus mengimpor BukuDao. Hal ini melanggar MVC karena View mengakses DAO secara langsung.
+
+4. BukuDaoMemori gagal dikompilasi karena belum mengimplementasikan method stokHabis().
+
+5. BukuController perlu diubah karena Controller bertugas menangani aksi tombol.
+
+Refleksi:
+1. Inheritance adalah pewarisan class, sedangkan realization adalah implementasi interface.
+
+2. Agar Controller tidak bergantung pada satu implementasi DAO.
+
+3. View tidak boleh menangani logika bisnis dan penyimpanan data.
+
+4. Relasi antara pelanggan, transaksi, dan data utama dalam aplikasi kelompok.
+
+5. Implementasi DAO perlu diubah agar menggunakan MySQL.
