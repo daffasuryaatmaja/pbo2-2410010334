@@ -1,0 +1,19 @@
+Eksperimen
+1. Program mengalami SQLException karena tidak dapat terhubung ke server MySQL yang sedang tidak berjalan.
+
+2. Program mengalami NoSuchFileException karena file config.properties tidak ditemukan.
+
+3. INSERT gagal karena kode PBO-001 sudah digunakan dan melanggar batasan UNIQUE pada database.
+
+4. Query gagal karena parameter tanda tanya (?) belum diberi nilai menggunakan setString().
+
+Refleksi
+1. executeQuery() digunakan untuk menjalankan perintah SELECT dan mengambil data, sedangkan executeUpdate() digunakan untuk INSERT, UPDATE, dan DELETE serta mengembalikan jumlah baris yang terpengaruh.
+
+2. Nomor parameter PreparedStatement dimulai dari 1 karena JDBC menggunakan penomoran indeks satu, bukan nol. Urutannya mengikuti posisi tanda tanya (?) pada query SQL.
+
+3. Input admin' -- dapat membuat login tembus karena tanda petik menutup nilai username dan tanda -- menjadikan pemeriksaan password sebagai komentar SQL.
+
+4. Jika Connection tidak ditutup, koneksi database akan terus terpakai sehingga dapat menyebabkan kehabisan koneksi dan aplikasi gagal mengakses database.
+
+5. Kredensial database tidak boleh ditulis langsung di dalam kode karena dapat diketahui orang lain jika kode dibagikan atau diunggah ke GitHub, sehingga berisiko disalahgunakan.
