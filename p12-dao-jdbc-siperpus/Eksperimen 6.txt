@@ -1,0 +1,9 @@
+1. Setelah buku ditambahkan dan aplikasi dibuka kembali, data tetap tersimpan karena menggunakan MySQL. Berbeda dengan P10 yang menggunakan memori sehingga data tambahan hilang saat aplikasi ditutup.
+
+2. Penghapusan buku PBO-001 ditolak karena masih memiliki riwayat peminjaman yang terhubung melalui FOREIGN KEY. Pesan kesalahan berasal dari BukuDaoJdbc yang ditangkap oleh BukuController.
+
+3. Pesan yang muncul adalah "Data buku gagal dibaca" karena MySQL tidak aktif. Kesalahan tersebut ditangani oleh DataAksesException dan ditampilkan melalui controller.
+
+4. Karena aplikasi mengambil data langsung dari MySQL setiap kali tombol Cari ditekan. Jadi, perubahan dari HeidiSQL langsung ditampilkan pada tabel.
+
+5. Ya, aplikasi tetap berjalan meskipun MySQL mati karena BukuDaoMemori menyimpan data di memori. Namun, perubahan data tidak tersimpan secara permanen dan akan hilang saat aplikasi ditutup.

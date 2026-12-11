@@ -1,0 +1,4 @@
+target/
+config.properties
+nbproject/private/
+nbactions.xml
